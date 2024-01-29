@@ -16,8 +16,8 @@
 * [WebpushConfig](https://github.com/chad63e/anvil-firebase/wiki/WebpushConfig)
 * [FCMOptions](https://github.com/chad63e/anvil-firebase/wiki/FCMOptions)
 * [WebpushFCMOptions](https://github.com/chad63e/anvil-firebase/wiki/WebpushFCMOptions)
-* [WebpushNotification]
-* [WebpushNotificationAction]
-* [Response]
-* [BatchResponse]
-* [TopicManagementResponse]
+* [WebpushNotification](https://github.com/chad63e/anvil-firebase/wiki/WebpushNotification)
+* [WebpushNotificationAction](https://github.com/chad63e/anvil-firebase/wiki/WebpushNotificationAction)
+* [Response](https://github.com/chad63e/anvil-firebase/wiki/Response)
+* [BatchResponse](https://github.com/chad63e/anvil-firebase/wiki/BatchResponse)
+* [TopicManagementResponse](https://github.com/chad63e/anvil-firebase/wiki/TopicManagementResponse)
