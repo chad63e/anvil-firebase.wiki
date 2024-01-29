@@ -5,5 +5,5 @@
 **Client**
 
 * [FirebaseConfig]
-* [FirebaseClient]
+* [FirebaseClient](https://github.com/chad63e/anvil-firebase/wiki/FirebaseClient)
 * [ActionMap](https://github.com/chad63e/anvil-firebase/wiki/ActionMap)
