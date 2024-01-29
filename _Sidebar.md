@@ -12,7 +12,7 @@
 
 * [Message](https://github.com/chad63e/anvil-firebase/wiki/Message)
 * [SimpleMessage](https://github.com/chad63e/anvil-firebase/wiki/SimpleMessage)
-* [MulticastMessage]
+* [MulticastMessage](https://github.com/chad63e/anvil-firebase/wiki/MulticastMessage)
 * [WebpushConfig]
 * [FCMOptions]
 * [WebpushFCMOptions]
