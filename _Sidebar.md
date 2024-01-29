@@ -6,4 +6,4 @@
 
 * [FirebaseConfig]
 * [FirebaseClient]
-* [ActionMap]
+* [ActionMap](https://github.com/chad63e/anvil-firebase/wiki/ActionMap)
