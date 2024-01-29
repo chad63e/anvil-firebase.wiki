@@ -15,7 +15,7 @@
 * [MulticastMessage](https://github.com/chad63e/anvil-firebase/wiki/MulticastMessage)
 * [WebpushConfig](https://github.com/chad63e/anvil-firebase/wiki/WebpushConfig)
 * [FCMOptions](https://github.com/chad63e/anvil-firebase/wiki/FCMOptions)
-* [WebpushFCMOptions]
+* [WebpushFCMOptions](https://github.com/chad63e/anvil-firebase/wiki/WebpushFCMOptions)
 * [WebpushNotification]
 * [WebpushNotificationAction]
 * [Response]
