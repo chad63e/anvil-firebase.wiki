@@ -1,20 +1,15 @@
 # Quick Start Guide: Setting Up Firebase Messaging in Anvil
 
-This guide provides a comprehensive setup for integrating Firebase Messaging into an Anvil application, covering both the Firebase Console configuration and Anvil client/server-side setup.
+This guide provides a comprehensive setup for integrating Firebase Messaging into an Anvil application, including Firebase Console configuration, client/server-side setup, service worker setup, and specific Python and library version requirements.
 
 ## Guide Outline
 1. [Setting Up Firebase Project in Firebase Console](#part-1-setting-up-firebase-project-in-firebase-console)
-   - [Create a Firebase Project](#step-1-create-a-firebase-project)
-   - [Get Firebase Config Dictionary](#step-2-get-firebase-config-dictionary)
-   - [Obtain VAPID Key](#step-3-obtain-vapid-key)
-   - [Download Service Account JSON](#step-4-download-service-account-json)
-   - [Set Up Service Worker in Anvil Assets](#step-5-set-up-service-worker-in-anvil-assets)
-2. [Setup Service Worker](#part-2-service-worker-setup)
-3. [Client-Side Setup in Anvil Main Form](#part-3-client-side-setup-in-anvil-main-form)
-   - [Example Anvil Form Code](#example-anvil-form-code)
-4. [Server-Side Interaction in Anvil](#part-4-server-side-interaction-in-anvil)
-   - [Server Code Example](#server-code-example)
-5. [Conclusion](#conclusion)
+2. [Add Third Pary Dependancy](#part-2-add-third-party-dependency)
+3. [Update Python Version and Add Library in Anvil](#part-3-update-python-version-and-add-library)
+4. [Service Worker Setup](#part-2-service-worker-setup)
+5. [Client-Side Setup in Anvil Main Form](#part-3-client-side-setup-in-anvil-main-form)
+6. [Server-Side Interaction in Anvil](#part-4-server-side-interaction-in-anvil)
+7. [Conclusion](#conclusion)
 
 ---
 
@@ -39,8 +34,19 @@ This guide provides a comprehensive setup for integrating Firebase Messaging int
 
 [Back to Top](#quick-start-guide-setting-up-firebase-messaging-in-anvil)
 
-## Part 2: Service Worker Setup
+## Part 2: Add Third Party Dependency
+Add the third-party dependency to your Anvil app using the App ID `RKFWZQMLZXJT6WEG`. Or use this clone link to create you own [Clone App](https://anvil.works/build#clone:RKFWZQMLZXJT6WEG=BF3KOOE7J5CNVEDGY7XJK5ZV)
 
+## Part 3: Update Python Version and Add Library
+Change Python Version to 3.10 (Beta)
+In the Anvil editor, open the "Settings" tab.
+Under the "Python Version" section, select "Python 3.10 (Beta)".
+Add firebase-admin Version 6.4.0 or greater
+Still in the "Settings" tab, locate the "Server Uplink Environment" section.
+Add the following line to the "Uplink packages" field: firebase-admin==6.4.0.
+Ensure you have the necessary server-side environment set up to accommodate this version.
+
+## Part 4: Service Worker Setup
 ### Set Up Service Worker in Anvil Assets
 1. In Anvil IDE, go to "Assets" and add a new file named `fb-service-worker.js`.
 2. Copy and paste the provided service worker code into this file.
@@ -50,7 +56,7 @@ This guide provides a comprehensive setup for integrating Firebase Messaging int
   - If your service worker is not named `fb-service-worker.js`, or if it's located outside of the Anvil assets directory, you'll need to specify the `service_worker_url` when initializing the `FirebaseClient`.
 
 <details>
-<summary>SERVICE WORKER CODE:</summary>
+<summary>Click to view the SERVICE WORKER CODE</summary>
 
 ```javascript
 // Import the Firebase scripts
@@ -270,8 +276,7 @@ This service worker dynamically loads the Firebase configuration and actions. It
 
 [Back to Top](#quick-start-guide-setting-up-firebase-messaging-in-anvil)
 
-## Part 3: Client-Side Setup in Anvil Main Form
-
+## Part 5: Client-Side Setup in Anvil Main Form
 ### Example Anvil Form Code
 Below is an example of how to set up Firebase in the client side of an Anvil app. It's important to initialize Firebase after the Dom window is fully loaded to ensure all elements are rendered and ready.
 
@@ -339,8 +344,7 @@ class MainForm(MainFormTemplate):
 
 [Back to Top](#quick-start-guide-setting-up-firebase-messaging-in-anvil)
 
-## Part 4: Server-Side Interaction in Anvil
-
+## Part 6: Server-Side Interaction in Anvil
 ### Server Code Example
 Here's how you can interact with Firebase on the server side. Remember to instantiate `FirebaseMessaging` in each callable function, unless using a persistent server.
 
