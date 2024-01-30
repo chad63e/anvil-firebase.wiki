@@ -4,9 +4,9 @@ This guide provides a comprehensive setup for integrating Firebase Messaging int
 
 ## Guide Outline
 1. [Setting Up Firebase Project in Firebase Console](#part-1-setting-up-firebase-project-in-firebase-console)
-2. [Add Third Pary Dependancy](#part-2-add-third-party-dependency)
+2. [Add Third-Party Dependency](#part-2-add-third-party-dependency)
 3. [Update Python Version and Add Library in Anvil](#part-3-update-python-version-and-add-library)
-4. [Service Worker Setup](#part-2-service-worker-setup)
+4. [Service Worker Setup (Optional)](#part-2-service-worker-setup)
 5. [Client-Side Setup in Anvil Main Form](#part-3-client-side-setup-in-anvil-main-form)
 6. [Server-Side Interaction in Anvil](#part-4-server-side-interaction-in-anvil)
 7. [Conclusion](#conclusion)
@@ -48,12 +48,12 @@ Ensure you have the necessary server-side environment set up to accommodate this
 
 ## Part 4: Service Worker Setup
 ### Set Up Service Worker in Anvil Assets
-1. In Anvil IDE, go to "Assets" and add a new file named `fb-service-worker.js`.
-2. Copy and paste the provided service worker code into this file.
-3. This file is crucial for handling Firebase notifications.
+1. In the Anvil IDE, the Firebase integration should work without needing to add a service worker to your app. However, if you encounter Service Worker Origin errors, you can add a new service worker file.
+2. To do this, go to "Assets" and add a new file named `fb-service-worker.js`.
+3. Copy and paste the provided service worker code into this file. This file is crucial for handling Firebase notifications.
 - Notes: 
-  - While it's possible to use your own service worker, if you choose to utilize `ActionMap` and `FirebaseClient.add_action_map`, you'll need to incorporate the associated handling code as outlined below.
-  - If your service worker is not named `fb-service-worker.js`, or if it's located outside of the Anvil assets directory, you'll need to specify the `service_worker_url` when initializing the `FirebaseClient`.
+    - While it's possible to use your own service worker, if you choose to utilize `ActionMap` and `FirebaseClient.add_action_map`, you'll need to incorporate the associated handling code as outlined below.
+    - If your service worker is not named `fb-service-worker.js`, or if it's located outside of the Anvil assets directory, you'll need to specify the `service_worker_url` when initializing the `FirebaseClient`.
 
 <details>
 <summary>Click to view the SERVICE WORKER CODE</summary>
