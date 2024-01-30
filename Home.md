@@ -7,8 +7,8 @@ This guide provides a comprehensive setup for integrating Firebase Messaging int
 2. [Add Third-Party Dependency](#part-2-add-third-party-dependency)
 3. [Update Python Version and Add Library in Anvil](#part-3-update-python-version-and-add-library)
 4. [Service Worker Setup (Optional)](#part-4-service-worker-setup)
-5. [Client-Side Setup in Anvil Main Form](#part-3-client-side-setup-in-anvil-main-form)
-6. [Server-Side Interaction in Anvil](#part-4-server-side-interaction-in-anvil)
+5. [Client-Side Setup in Anvil Main Form](#part-5-client-side-setup-in-anvil-main-form)
+6. [Server-Side Interaction in Anvil](#part-6-server-side-interaction-in-anvil)
 7. [Conclusion](#conclusion)
 
 ---
