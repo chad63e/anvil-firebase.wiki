@@ -305,7 +305,7 @@ class MainForm(MainFormTemplate):
 
         # Initialize Firebase Client
         self.firebase_client = FirebaseClient(
-            config=firebase_config
+            config=firebase_config,
             public_vapid_key=PUBLIC_VAPID_KEY,
             message_handler=self.message_handler, # Optional
             subscribe_handler=self.subscribe_handler, # Optional
